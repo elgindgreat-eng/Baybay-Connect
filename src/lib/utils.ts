@@ -141,7 +141,7 @@ export function weatherLabel(code: number) {
   if (code === 0) return { label: 'Clear sky', icon: 'sun' }
   if (code <= 2) return { label: 'Partly cloudy', icon: 'cloud-sun' }
   if (code === 3) return { label: 'Overcast', icon: 'cloud' }
-  if (code <= 48) return { label: 'Clear sky', icon: 'cloud' }
+  if (code <= 48) return { label: 'Foggy', icon: 'cloud' }
   if (code <= 57) return { label: 'Light drizzle', icon: 'rain' }
   if (code <= 67) return { label: 'Rain', icon: 'rain' }
   if (code <= 77) return { label: 'Rain showers', icon: 'rain' }
